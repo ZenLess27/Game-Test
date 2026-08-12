@@ -1,0 +1,164 @@
+CHOICE ASSETS/background/auditorium.png
+image 1920,1080
+CHOICE ASSETS/background/bk.png
+image 1920,1080
+CHOICE ASSETS/background/gerbang.png
+image 1920,1080
+CHOICE ASSETS/background/kafe.png
+image 1920,1080
+CHOICE ASSETS/background/kamar.png
+image 1920,1080
+CHOICE ASSETS/background/kantin.png
+image 1920,1080
+CHOICE ASSETS/background/kelas.png
+image 1920,1080
+CHOICE ASSETS/background/koridor.png
+image 1920,1080
+CHOICE ASSETS/background/laptop.png
+image 1920,1080
+CHOICE ASSETS/background/mainmenu1.PNG
+image 1920,1080
+CHOICE ASSETS/background/perpus.png
+image 1920,1080
+CHOICE ASSETS/background/rumah.png
+image 1920,1080
+CHOICE ASSETS/background/taman.png
+image 1920,1080
+CHOICE ASSETS/background/tutor.png
+image 1920,1080
+CHOICE ASSETS/character/alya_serious.png
+image 1920,1080
+CHOICE ASSETS/character/alya_smile.png
+image 1920,1080
+CHOICE ASSETS/character/ayah.png
+image 1920,1080
+CHOICE ASSETS/character/dimas.png
+image 1920,1080
+CHOICE ASSETS/character/dimas_ipad or book.png
+image 1920,1080
+CHOICE ASSETS/character/dimas_think.png
+image 1920,1080
+CHOICE ASSETS/character/guru bimbingan.png
+image 1920,1080
+CHOICE ASSETS/character/guru or wali kelas or guru fisika.png
+image 1920,1080
+CHOICE ASSETS/character/ibu.png
+image 1920,1080
+CHOICE ASSETS/character/kepala sekolah.png
+image 1920,1080
+CHOICE ASSETS/character/niskala_hai.png
+image 1920,1080
+CHOICE ASSETS/character/niskala_sad.png
+image 1920,1080
+CHOICE ASSETS/character/niskala_smile.png
+image 1920,1080
+CHOICE ASSETS/character/niskala_think.png
+image 1920,1080
+CHOICE ASSETS/character/pakarif.png
+image 1920,1080
+CHOICE ASSETS/character/pakarif_serious.png
+image 1920,1080
+CHOICE ASSETS/character/raka.png
+image 1920,1080
+CHOICE ASSETS/character/raka_laugh.png
+image 1920,1080
+CHOICE ASSETS/character/raka_smile.png
+image 1920,1080
+CHOICE ASSETS/character/siswa a,b.png
+image 1920,1080
+CHOICE ASSETS/character/teman raka.png
+image 1920,1080
+audio/applause.mp3
+music -
+audio/book_flip.mp3
+music -
+audio/click.mp3
+music -
+audio/ending bad.mp3
+music -
+audio/ending bittersweet.mp3
+music -
+audio/ending good.mp3
+music -
+audio/happy achievement.mp3
+music -
+audio/morning.mp3
+music -
+audio/notification.mp3
+music -
+audio/sad reflection.mp3
+music -
+audio/school ambience.mp3
+music -
+audio/school_bell.mp3
+music -
+audio/tense moment.mp3
+music -
+audio/typewriter.mp3
+music -
+images/background/auditorium.PNG
+image 1672,941
+images/background/bk.PNG
+image 1672,941
+images/background/gerbang.PNG
+image 1672,941
+images/background/kamar.PNG
+image 1672,941
+images/background/kantin.PNG
+image 1672,941
+images/background/kelas.PNG
+image 1672,941
+images/background/koridor.PNG
+image 1672,941
+images/background/laptop.PNG
+image 1672,941
+images/background/perpus.PNG
+image 1672,941
+images/background/rumah.PNG
+image 1672,941
+images/background/taman.PNG
+image 1672,941
+images/background/tutor.PNG
+image 1672,941
+images/character/alya_serious.png
+image 1920,1080
+images/character/alya_smile.png
+image 1920,1080
+images/character/ayah.png
+image 1920,1080
+images/character/dimas.png
+image 1920,1080
+images/character/dimas_ipad or book.png
+image 1920,1080
+images/character/dimas_think.png
+image 1920,1080
+images/character/guru bimbingan.png
+image 1920,1080
+images/character/guru or wali kelas or guru fisika.png
+image 1920,1080
+images/character/ibu.png
+image 1920,1080
+images/character/kepala sekolah.png
+image 1920,1080
+images/character/niskala_hai.png
+image 1920,1080
+images/character/niskala_sad.png
+image 1920,1080
+images/character/niskala_smile.png
+image 1920,1080
+images/character/niskala_think.png
+image 1920,1080
+images/character/pakarif.png
+image 1920,1080
+images/character/pakarif_serious.png
+image 1920,1080
+images/character/raka.png
+image 1920,1080
+images/character/raka_laugh.png
+image 1920,1080
+images/character/raka_smile.png
+image 1920,1080
+images/character/siswa a,b.png
+image 1920,1080
+images/character/teman raka.png
+image 1920,1080
